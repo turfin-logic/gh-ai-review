@@ -30,7 +30,7 @@ These examples require a real accessible PR. `--dry-run` prevents posting, but s
 ```sh
 npm test
 npm run typecheck
-npm audit --audit-level=high
+npm audit --omit=dev --audit-level=high
 npm pack --dry-run
 ```
 
